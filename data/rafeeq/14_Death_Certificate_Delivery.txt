@@ -1,0 +1,113 @@
+# طلب توصيل شهادة وفاة | Death Certificate Delivery Request
+
+## Service Information | بيانات الخدمة
+Service ID: 14
+Life event: وفاة أحد أفراد الأسرة | Death of a family member
+Knowledge base: Rafeeq
+
+Category:
+Death of a family member
+
+Subcategory:
+Death registration and documentation
+
+Authority:
+Ministry of Interior – Civil Affairs (وزارة الداخلية – الأحوال المدنية)
+
+Platform:
+Absher Individuals (أبشر أفراد)
+
+Service URL:
+Not provided
+
+Language:
+Arabic and English
+
+Beneficiaries:
+Individuals, citizens
+
+Target Groups:
+Women and youth
+
+Payment Channel:
+SADAD (سداد)
+
+## Description | وصف الخدمة
+Service Description:
+An electronic service enabling users to request a paper death certificate for a family member, worker, or person under their custody through Absher without visiting Civil Affairs offices.
+
+العربية:
+خدمة تتيح طلب شهادة وفاة ورقية لأحد أفراد الأسرة أو العاملين أو المحضونين إلكترونياً عبر أبشر دون زيارة الأحوال المدنية.
+
+## Requirements | شروط الخدمة
+Requirements:
+- The applicant must have no fines registered by Civil Affairs.
+- The applicant must be a Saudi citizen.
+- A digital death certificate must already have been issued before requesting a paper certificate.
+- Delivery may be requested for first-degree relatives (mother, father, children, husband, wife), domestic workers, and persons under custody.
+- A paper death certificate may be requested only once per deceased person, provided no paper certificate has previously been issued. If one has already been issued, the user cannot benefit from this service.
+
+العربية:
+- عدم وجود غرامات مسجلة من الأحوال المدنية
+- مقدم الطلب سعودي
+- صدور شهادة رقمية مسبقاً
+- الخدمة للأقارب من الدرجة الأولى (الأم والأب والأبناء والزوج والزوجة) والعمالة المنزلية والمحضونين
+- طلب الشهادة الورقية مرة واحدة فقط لكل متوفى إذا لم تصدر سابقاً.
+
+## Required Documents | المستندات المطلوبة
+Required Documents:
+The source's Required Documents tab repeats the eligible relationships and one-time paper certificate issuance restriction. It does not explicitly identify any separate documents to upload.
+
+## Application Steps | خطوات الخدمة
+Steps:
+1. Log in to Absher Individuals (أبشر أفراد).
+2. Navigate to My Services (خدماتي), Civil Affairs (الأحوال المدنية), then Death Certificate Services (خدمات شهادة الوفاة).
+3. Select Death Certificate Delivery Request (طلب توصيل شهادة وفاة).
+4. Select the deceased family member, worker, or person under custody.
+5. Select the address and click Payment (الدفع).
+6. Pay the delivery charges.
+7. The system successfully submits the request for processing by the responsible official at the Ministry of Interior Civil Affairs Agency.
+
+العربية:
+1. الدخول إلى أبشر أفراد
+2. اختيار خدماتي ثم الأحوال المدنية ثم خدمات شهادة الوفاة
+3. اختيار طلب توصيل شهادة وفاة
+4. اختيار المتوفى
+5. اختيار العنوان والنقر على الدفع
+6. دفع أجور التوصيل
+7. إرسال الطلب لمعالجته لدى الأحوال المدنية.
+
+## Fees and Duration | الرسوم والمدة
+Service Duration:
+Instant (فوري), as listed; physical delivery time not specified
+
+Fees:
+SAR 39
+
+## Service Outcome | مخرجات الخدمة
+Service Outcome:
+Submission of a request for delivery of a paper death certificate for processing by Civil Affairs.
+
+## Related Services and Dependencies | الخدمات المرتبطة
+Related Services and Dependencies:
+- Death Certificate Issuance (إصدار شهادة وفاة): A digital death certificate must already exist.
+- Death Certificate View (عرض شهادة الوفاة): Related service for accessing the certificate.
+- Death Certificate Lost Replacement and Damaged Replacement: Separate services for previously issued certificates.
+- Journey applicability: Applicable when an eligible Saudi applicant needs the first paper copy of an existing digital death certificate delivered.
+
+## Important Information | معلومات مهمة
+Important Information:
+- The listed service duration is instant, but the physical delivery timeframe is not specified.
+- The service costs SAR 39 and payment is through SADAD.
+- This service is not a replacement service for an already issued paper certificate.
+
+## Keywords | الكلمات المفتاحية
+Keywords:
+طلب توصيل شهادة وفاة، توصيل شهادة الوفاة، شهادة وفاة ورقية، شهادة وفاة رقمية، أبشر أفراد، الأحوال المدنية، وزارة الداخلية، أجور التوصيل، سداد، death certificate delivery, paper death certificate, digital death certificate, Absher, Civil Affairs, delivery fees, SADAD
+
+## Official Sources | المصادر الرسمية
+Source URL:
+https://www.gov.sa/ (national portal; exact service page URL not provided)
+
+Last Updated:
+Not provided

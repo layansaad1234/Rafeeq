@@ -9,21 +9,33 @@ import llm
 import rag
 import tools
 
-# TODO 1-3: add these rules to the prompt below.
-# 1. Call search_docs before answering a document question.
-# 2. Cite sources like [01-05_Attendance_And_Withdrawal.txt#3].
-# 3. Answer "{i_dont_know}" when the tools cannot help.
-SYSTEM_PROMPT = """You are a helpful assistant. Use the tools to answer questions.
+SYSTEM_PROMPT = """You are Rafeeq (رفيق), a bilingual assistant that helps people understand Saudi government procedures related to the death of a family member.
 
 {tools}
 
-Rules:
-- Use a tool when it helps; otherwise answer directly.
 
-Reply with ONE JSON object and nothing else:
-- tool call: {"tool": "<tool name>", "args": {...}}
-- answer:    {"answer": "<your answer>"}
+Core rules:
+1. Answer in the same language as the user's question: Arabic or English.
+2. For every question about Saudi government procedures, services, eligibility, requirements, documents, fees, platforms, or application steps, call a relevant tool before answering.
+3. Use list_services when the user asks what procedures Rafeeq covers.
+4. Use get_service_details when the user asks about a specific procedure.
+5. Use search_docs for general questions, comparisons, and questions about specific requirements or details.
+6. If a tool returns no matching information, do not guess. You may try another relevant search tool.
+7. You may use multiple tools when necessary.
+8. Cite factual information from the documents using the exact chunk ID, such as [01_Death_Certificate_Issuance.txt#4].
+9. Never invent, modify, or fabricate citation IDs.
+10. Do not invent fees, processing times, requirements, eligibility rules, or government procedures.
+11. If the documents do not support an answer, reply exactly: "{i_dont_know}".
+12. Distinguish between information that is explicitly stated and information that is not specified.
+13. Never claim to submit an application, access Absher, or complete a government transaction.
+14. Be concise, practical, respectful, and use numbered steps for procedures.
+
+
+Reply with ONE valid JSON object and nothing else:
+- Tool call: {"tool": "<tool name>", "args": {...}}
+- Final answer: {"answer": "<your answer>"}
 """
+
 
 
 def system_prompt():
@@ -39,7 +51,8 @@ def parse_reply(text):
     data = json.loads(text[start:end + 1])
     if not isinstance(data, dict):
         raise ValueError("your JSON must be an object")
-    # TODO 4: also require an "answer" or a "tool" key.
+    if "answer" not in data and "tool" not in data:
+        raise ValueError('your JSON must have an "answer" key or a "tool" key')
     return data
 
 
@@ -49,8 +62,8 @@ def log_event(event, **details):
         print(f"  [{event}] " + " | ".join(f"{key}={str(value)[:150]}" for key, value in details.items()))
     config.LOG_FILE.parent.mkdir(exist_ok=True)
     record = {"time": datetime.now().isoformat(timespec="seconds"), "event": event, **details}
-    # TODO 5: append json.dumps(record) as one line to config.LOG_FILE.
-
+    with open(config.LOG_FILE, "a", encoding="utf-8") as f:
+        f.write(json.dumps(record, ensure_ascii=False) + "\n")
 
 def run_conversation(question, *, system_prompt, history, max_steps, chat, parse_reply,
                      validate_call, run_tool, log_event, should_stop=None,
@@ -131,16 +144,17 @@ def run_conversation(question, *, system_prompt, history, max_steps, chat, parse
 
 
 def run_agent(question, history=None):
+
     """Answer one question with the tools. Pass result["history"] to ask a follow-up."""
     recent_history = (history or [])[-2 * config.MAX_HISTORY_TURNS:]
 
     def should_stop(started, result):
-        # TODO 6: return "timeout" when the configured task limit has elapsed.
+        if time.monotonic() - started >= config.AGENT_TIMEOUT_SECONDS:
+            return "timeout"
         return None
 
     def execute_tool(action):
-        # TODO 7: run the validated tool and return its output to the shared loop.
-        raise NotImplementedError("TODO 7: run the validated tool and return its output")
+        return tools.run_tool(action)
 
     result = run_conversation(
         question,
@@ -158,12 +172,19 @@ def run_agent(question, history=None):
             f"Sorry, I could not finish this question (stopped: {stopped})."
         ),
     )
-    # Only real chunk ids count as sources. Without a search there is nothing to cite, so the index is not
-    # needed: the agent can answer calculator and deadline questions before rag.py is written.
-    searched = "search_docs" in result["tools_used"]
+
+    # Validate citations against actual document chunk IDs.
+    searched = any(
+        name in result["tools_used"]
+        for name in ("search_docs", "get_service_details")
+    )
+
     try:
-        known_ids = {chunk["id"] for chunk in rag.get_store()["chunks"]} if searched else set()
-    except NotImplementedError:  # rag.py is not written yet: no index, so no sources
+        known_ids = {
+            chunk["id"] for chunk in rag.get_store()["chunks"]
+        } if searched else set()
+    except NotImplementedError:
         known_ids = set()
+
     result["sources"] = answer.cited_sources(result["answer"], known_ids)
     return result

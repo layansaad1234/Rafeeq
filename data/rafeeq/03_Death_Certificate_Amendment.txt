@@ -1,0 +1,100 @@
+# Death Certificate Data Amendment | تعديل بيانات شهادة الوفاة
+
+## Service Information | بيانات الخدمة
+Service ID: 03
+Life event: وفاة أحد أفراد الأسرة | Death of a family member
+Knowledge base: Rafeeq
+
+Category | الفئة الرئيسية:
+Death of a family member | وفاة أحد أفراد الأسرة
+
+Subcategory | الفئة الفرعية:
+Death registration and documentation | تسجيل الوفاة وتوثيقها
+
+Responsible Government Agency | الجهة المسؤولة:
+Ministry of Interior — Civil Affairs | وزارة الداخلية — الأحوال المدنية
+
+Platform | المنصة:
+Absher Individuals | أبشر أفراد
+
+Eligibility | الفئة المستهدفة:
+الأفراد، المواطنون.
+Individuals, citizens.
+
+## Description | وصف الخدمة
+Service Description | وصف الخدمة:
+تتيح هذه الخدمة للمواطنين تعديل بيانات شهادة الوفاة إلكترونيًا لأحد أفراد الأسرة دون الحاجة لزيارة مكاتب الأحوال المدنية.
+This service enables citizens to amend the death certificate data of a family member electronically without visiting Civil Affairs offices.
+
+## Requirements | شروط الخدمة
+Requirements and Prerequisites | المتطلبات والشروط:
+1. سداد الغرامات المالية المسجلة من الأحوال المدنية من خلال البنك ومن ثم المدفوعات الحكومية.
+2. أن يكون عمر مقدم الطلب 18 سنة هجرية فأكثر.
+3. عدم وجود طلب قائم مسبق لأي من خدمات شهادة الوفاة لنفس المتوفى.
+4. أن تكون شهادة الوفاة قد أصدرت مسبقًا.
+
+1. Pay outstanding Civil Affairs fines through the bank's government payments service.
+2. The applicant must be at least 18 Hijri years old.
+3. There must be no existing pending request for any death certificate service for the same deceased person.
+4. The death certificate must have been issued previously.
+
+## Required Documents | المستندات المطلوبة
+Required Documents | المستندات المطلوبة:
+المستندات المطلوبة التي تؤكد صحة الطلب لتعديل بيانات شهادة الوفاة.
+Supporting documents that substantiate the requested amendment to the death certificate. Specific document types are not listed in the supplied source.
+
+## Application Steps | خطوات الخدمة
+Application Steps | الخطوات:
+1. يقوم المستخدم بالدخول على منصة أبشر أفراد.
+2. يقوم المستخدم بالنقر على خدماتي ثم الأحوال المدنية ثم خدمات شهادة الوفاة.
+3. يقوم المستخدم بالنقر على خدمة "تعديل بيانات شهادات الوفاة".
+4. يقوم المستخدم باختيار المتوفى.
+5. يقوم المستخدم بتعديل الحقول القابلة للتعديل وإرفاق المستندات المطلوبة.
+6. يقوم المستخدم بالموافقة على الإقرار واشتراطات الخدمة.
+7. يقوم النظام بإرسال الطلب بنجاح لتتم معالجته من قِبل المسؤول لدى وكالة وزارة الداخلية للأحوال المدنية.
+
+1. Log in to Absher Individuals.
+2. Navigate to My Services, Civil Affairs, then Death Certificate Services.
+3. Select Amend Death Certificate Data.
+4. Select the deceased person.
+5. Edit the editable fields and attach the required supporting documents.
+6. Accept the declaration and service conditions.
+7. The system submits the request for processing by the responsible official at the Ministry of Interior's Civil Affairs Agency.
+
+## Fees and Duration | الرسوم والمدة
+Service Duration | مدة تنفيذ الخدمة:
+فوري (as displayed in the supplied screenshot). This does not establish the time needed for official review or approval.
+Instant (as displayed); review and approval time not verified.
+
+Deadlines | المواعيد النهائية:
+Not specified in the supplied source | غير محددة في المعلومات المقدمة.
+
+Service Fees | رسوم الخدمة:
+Not verified from the supplied source | لم يتم التحقق منها.
+Outstanding Civil Affairs fines, if any, must be paid as stated in the requirements; these are not necessarily service fees.
+
+## Service Outcome | مخرجات الخدمة
+Service Outcome | مخرجات الخدمة:
+Submission of an amendment request for official processing; submission does not establish approval or completion of the amendment.
+إرسال طلب تعديل البيانات لمعالجته من قبل المسؤول المختص، ولا يعني إرسال الطلب الموافقة عليه أو اكتمال التعديل.
+
+## Related Services and Dependencies | الخدمات المرتبطة
+Journey Dependency | ارتباط الخدمة بالرحلة:
+Rafeeq classification (inferred): conditional service, relevant when a previously issued death certificate contains data requiring correction. Not a mandatory step for every bereaved family.
+تصنيف رفيق (استنتاج): خدمة مشروطة عند الحاجة إلى تصحيح بيانات شهادة وفاة صادرة مسبقًا، وليست خطوة إلزامية لجميع الأسر.
+
+## Important Information | معلومات مهمة
+Not specified in the collected record. | غير محدد في السجل المتاح.
+
+## Keywords | الكلمات المفتاحية
+Death Certificate Data Amendment، تعديل بيانات شهادة الوفاة
+
+## Official Sources | المصادر الرسمية
+Official Source URL | رابط المصدر الرسمي:
+https://my.gov.sa/ar/services/2837431
+
+Source Metadata | بيانات المصدر:
+Source: Saudi National Platform (GOV.SA) | المنصة الوطنية
+Responsible authority: Ministry of Interior | وزارة الداخلية
+Last Modified | تاريخ آخر تعديل: Not provided | غير متوفر في المعلومات المقدمة.
+Date Accessed | تاريخ الاطلاع: 01/12/2026

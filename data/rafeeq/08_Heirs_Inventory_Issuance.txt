@@ -1,0 +1,107 @@
+# إصدار حصر الورثة | Issuance of Heirs Inventory
+
+## Service Information | بيانات الخدمة
+Service ID: 08
+Life event: وفاة أحد أفراد الأسرة | Death of a family member
+Knowledge base: Rafeeq
+
+Category:
+Death of a family member
+
+Subcategory:
+Inheritance and estate management
+
+Authority:
+Ministry of Justice (وزارة العدل)
+
+Platform:
+منصة التركات
+
+Language:
+Arabic
+
+Beneficiaries:
+Individuals
+
+Target Groups:
+Women, elderly people, youth, and people with special needs
+
+Authentication:
+National Unified Access (النفاذ الوطني الموحد)
+
+## Description | وصف الخدمة
+Service Description:
+An electronic service enabling beneficiaries to issue an heirs inventory document containing the details of the deceased, the heirs, and their inheritance shares.
+
+العربية:
+خدمة إلكترونية تتيح إصدار وثيقة حصر الورثة وتشمل بيانات المورث والورثة وأنصبتهم.
+
+## Requirements | شروط الخدمة
+Requirements:
+- Provide supporting documents according to the electronic form requirements, such as a copy of the death certificate.
+- Provide details of all heirs and witnesses.
+- If the applicant represents an heir, a valid power of attorney is required, or a foreign power of attorney must be attached after authentication by the Ministry of Justice.
+- Documents issued outside Saudi Arabia must be authenticated by the Ministry of Justice. If the applicant acts under a foreign power of attorney, it is verified; if verification is unsuccessful, the power of attorney must be attached to the application.
+
+العربية:
+- توفر الوثائق الداعمة حسب النموذج مثل صورة شهادة الوفاة
+- توفير بيانات جميع الورثة والشهود
+- وكالة سارية إذا كان مقدم الطلب وكيلاً عن وارث، أو إرفاق الوكالة الخارجية بعد تصديق وزارة العدل
+- تصديق الوثائق الصادرة خارج المملكة من وزارة العدل والتحقق من الوكالة الخارجية وإرفاقها عند تعذر التحقق.
+
+## Required Documents | المستندات المطلوبة
+Required Documents:
+The dedicated Required Documents tab contains no content. The service conditions identify supporting documents such as a copy of the death certificate and, where applicable, a power of attorney. Additional documents may depend on the electronic form requirements.
+
+## Application Steps | خطوات الخدمة
+Steps:
+1. Log in to منصة التركات using National Unified Access.
+2. Open the Electronic Services (الخدمات الإلكترونية) page.
+3. Select Heirs Inventory (حصر الورثة).
+4. Select Start Service (بدء الخدمة).
+5. Accept the service declaration and enter the required information: applicant details, deceased details, heir identification details, heirs' details, and witnesses' details.
+6. Review the application.
+7. Select Save and Send (حفظ وإرسال).
+
+العربية:
+1. تسجيل الدخول إلى منصة التركات عبر النفاذ الوطني الموحد
+2. اختيار الخدمات الإلكترونية
+3. اختيار حصر الورثة
+4. بدء الخدمة
+5. الموافقة على الإقرار وإدخال بيانات مقدم الطلب والمتوفى وتحديد الورثة وبيانات الورثة والشهود
+6. مراجعة الطلب
+7. حفظ وإرسال.
+
+## Fees and Duration | الرسوم والمدة
+Service Duration:
+2 days
+
+Fees:
+Not specified in the provided source
+
+Deadline:
+Not specified in the provided source
+
+## Service Outcome | مخرجات الخدمة
+Service Outcome:
+Issuance of an heirs inventory document containing the deceased's details, heirs, and inheritance shares.
+
+## Related Services and Dependencies | الخدمات المرتبطة
+Related Services and Dependencies:
+- Death Certificate Issuance (إصدار شهادة الوفاة): Relevant upstream service because the service conditions identify a copy of the death certificate as an example of supporting documentation.
+- Inheritance Calculation (حساب المواريث): Related service for calculating inheritance shares; not stated as a prerequisite.
+
+## Important Information | معلومات مهمة
+Important Information:
+The dedicated You Should Know (يجب أن تعرف) tab contains no content.
+
+## Keywords | الكلمات المفتاحية
+Keywords:
+حصر الورثة، إصدار حصر الورثة، ورثة، ورث، ميراث، تركة، منصة التركات، وزارة العدل، شهادة الوفاة، أنصبة الورثة، وكالة، شهود، heirs inventory, inheritance, estate, death certificate, legal heirs, inheritance shares
+
+## Official Sources | المصادر الرسمية
+Source URL:
+https://moj.gov.sa/ar/eServices/Pages/17b08d90-809c-45cf-bd41-9eb8d15fabcb.aspx
+
+Last Updated:
+7 جمادى الأولى 1448 هـ

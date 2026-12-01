@@ -1,0 +1,112 @@
+# إصدار حصر تركة | Estate Inventory Issuance
+
+## Service Information | بيانات الخدمة
+Service ID: 12
+Life event: وفاة أحد أفراد الأسرة | Death of a family member
+Knowledge base: Rafeeq
+
+Category:
+Death of a family member
+
+Subcategory:
+Inheritance and estate management
+
+Authority:
+Ministry of Justice (وزارة العدل)
+
+Platform:
+Estate Platform (منصة التركات), Najiz application and portal (تطبيق ناجز ومنصة ناجز)
+
+Service URL:
+Not provided
+
+Language:
+Arabic
+
+Beneficiaries:
+Individuals
+
+Target Groups:
+Women, elderly people, youth, people with special needs, and lawyers
+
+Service Launch Date:
+Not visible in the provided source
+
+Authentication:
+National Unified Access (النفاذ الوطني الموحد)
+
+## Description | وصف الخدمة
+Service Description:
+An electronic service enabling beneficiaries to issue an estate inventory document containing information about the deceased's funds and assets and documented rights related to the estate, through integration with other relevant authorities.
+
+العربية:
+خدمة تتيح إصدار وثيقة حصر التركة وتشمل بيانات أموال وأصول المورث والحقوق الموثقة المتعلقة بالتركة بالتكامل مع الجهات ذات العلاقة.
+
+## Requirements | شروط الخدمة
+Requirements:
+- An existing authenticated heirs inventory document (وثيقة حصر ورثة موثقة).
+- The applicant must be one of the heirs.
+
+العربية:
+- وجود وثيقة حصر ورثة موثقة
+- أن يكون مقدم الطلب أحد الورثة.
+
+## Required Documents | المستندات المطلوبة
+Required Documents:
+The Required Documents (المستندات المطلوبة) tab was not provided. An authenticated heirs inventory document is explicitly required under the service conditions; whether a separate upload is required is not specified.
+
+## Application Steps | خطوات الخدمة
+Steps:
+1. Log in to the Estate Platform using National Unified Access.
+2. Select the Electronic Services (الخدمات الإلكترونية) page.
+3. Select Estate Inventory (حصر التركة).
+4. Select the deceased's name from the list.
+5. Select Start Estate Inventory (بدء حصر التركة).
+6. The applicant is notified once the estate inventory authorities provide their responses.
+
+العربية:
+1. تسجيل الدخول إلى منصة التركات بالنفاذ الوطني الموحد
+2. اختيار الخدمات الإلكترونية
+3. اختيار حصر التركة
+4. اختيار اسم المورث
+5. بدء حصر التركة
+6. إشعار مقدم الطلب فور إفادة جهات حصر التركة.
+
+## Fees and Duration | الرسوم والمدة
+Service Duration:
+14 days (14 أيام)
+
+Fees:
+Not specified in the provided source
+
+Deadline:
+Not specified in the provided source
+
+## Service Outcome | مخرجات الخدمة
+Service Outcome:
+Issuance of an estate inventory document containing information about the deceased's funds, assets, and documented rights related to the estate.
+
+## Related Services and Dependencies | الخدمات المرتبطة
+Related Services and Dependencies:
+- Issuance of Heirs Inventory (إصدار حصر الورثة): Provides the required authenticated heirs inventory document.
+- Consensual Estate Division (قسمة تركة اتفاقية): Requires an estate inventory document and is a subsequent service for dividing eligible assets among heirs.
+- Inheritance Calculator (حساب المواريث): Related informational service; not stated as a prerequisite.
+- Journey applicability: Applicable to heirs seeking to identify and document estate assets and rights before estate distribution.
+
+## Important Information | معلومات مهمة
+Important Information:
+The You Should Know (يجب أن تعرف) tab was not provided.
+
+## Keywords | الكلمات المفتاحية
+Keywords:
+إصدار حصر تركة، حصر التركة، وثيقة حصر التركة، حصر أموال المتوفى، أصول المورث، ممتلكات المتوفى، الحقوق الموثقة، حصر الورثة، الورثة، الميراث، قسمة التركة، منصة التركات، ناجز، وزارة العدل، estate inventory, estate inventory issuance, deceased assets, inheritance, heirs, estate assets, documented rights, estate division
+
+## Official Sources | المصادر الرسمية
+Source URL:
+https://moj.gov.sa/ar/eServices/Pages/2841c3bc-6aea-4ef7-9c70-934c28952fd8.aspx
+
+Service Level Agreement:
+Not provided as a URL
+
+Last Updated:
+7 جمادى الأولى 1448 هـ

@@ -1,0 +1,123 @@
+# إضافة مولود لوثيقة ورثة | Adding a Newborn to an Heirs Document
+
+## Service Information | بيانات الخدمة
+Service ID: 10
+Life event: وفاة أحد أفراد الأسرة | Death of a family member
+Knowledge base: Rafeeq
+
+Category:
+Death of a family member
+
+Subcategory:
+Inheritance and estate management
+
+Authority:
+Ministry of Justice (وزارة العدل)
+
+Platform:
+Najiz portal and application (منصة وتطبيق ناجز)
+
+Language:
+Arabic
+
+Beneficiaries:
+Individuals
+
+Target Groups:
+Women, elderly people, youth, people with special needs, and lawyers
+
+Service Launch Date:
+28 February 2025; application: September 2020
+
+Authentication:
+National Unified Access (النفاذ الوطني)
+
+## Description | وصف الخدمة
+Service Description:
+A service enabling the beneficiary to add a newborn to the heirs document of a deceased person.
+
+العربية:
+خدمة تمكن المستفيد من إضافة مولود على وثيقة ورثة متوفى.
+
+## Requirements | شروط الخدمة
+Requirements:
+- Supporting documents must be available according to the electronic form requirements, for example, a copy of the death certificate.
+- Provide the details of all heirs and witnesses.
+- If the applicant represents an heir, a valid power of attorney must exist, or a foreign power of attorney must be attached after authentication by the Ministry of Justice.
+- Documents issued outside Saudi Arabia must be authenticated by the Ministry of Justice. If the applicant acts under a foreign power of attorney, it is verified; if verification is unsuccessful, the power of attorney must be attached to the request.
+
+العربية:
+- توفر الوثائق الداعمة حسب النموذج مثل صورة شهادة الوفاة
+- توفير بيانات جميع الورثة والشهود
+- وكالة سارية إذا كان مقدم الطلب وكيلاً عن وارث، أو إرفاق الوكالة الخارجية بعد تصديق وزارة العدل
+- تصديق الوثائق الصادرة خارج المملكة والتحقق من الوكالة الخارجية وإرفاقها عند تعذر التحقق.
+
+## Required Documents | المستندات المطلوبة
+Required Documents:
+The official Required Documents tab states that no documents are required (لا يوجد مستندات مطلوبة). However, the Requirements tab explicitly calls for supporting documents according to the electronic form, such as a copy of the death certificate, and applicable power of attorney documents. Both statements are retained; the Required Documents tab should not be interpreted as waiving these conditions.
+
+## Application Steps | خطوات الخدمة
+Steps:
+1. Log in to Najiz using National Unified Access.
+2. Select All Electronic Services (جميع الخدمات الإلكترونية), then the Social Cases (الحالات الاجتماعية) package.
+3. Open Adding a Newborn to an Heirs Document (إضافة مولود لوثيقة ورثة).
+4. Select Use Service (استخدام الخدمة).
+5. Select Submit New Request (تقديم طلب جديد).
+6. Enter the basic details of the deceased's heirs document: document number and deceased's identity number.
+7. Enter the applicant's details.
+8. Enter the capacities of all heirs (صفات جميع الورثة).
+9. Enter the details of the newborn to be added.
+10. Enter the witnesses' details.
+11. Preview the request after completing all inputs.
+12. The beneficiary receives an SMS containing the request number and submission details.
+13. After the request has been reviewed, witnesses receive SMS notifications to log in and approve the authentication (المصادقة).
+
+العربية:
+1. تسجيل الدخول إلى ناجز بالنفاذ الوطني
+2. اختيار جميع الخدمات الإلكترونية وباقة الحالات الاجتماعية
+3. اختيار إضافة مولود لوثيقة ورثة
+4. استخدام الخدمة
+5. تقديم طلب جديد
+6. إدخال رقم الوثيقة ورقم هوية المتوفى
+7. إدخال بيانات مقدم الطلب
+8. إدخال صفات جميع الورثة
+9. إدخال بيانات المولود
+10. إدخال بيانات الشهود
+11. معاينة الطلب
+12. إشعار المستفيد برسالة نصية برقم الطلب وتفاصيله
+13. إشعار الشهود للمصادقة بعد تدقيق الطلب.
+
+## Fees and Duration | الرسوم والمدة
+Service Duration:
+2 days (يومان)
+
+Fees:
+Free
+
+Deadline:
+Not specified in the provided source
+
+## Service Outcome | مخرجات الخدمة
+Service Outcome:
+A request to add a newborn to an existing heirs document, with SMS notification of the request details and witness authentication following review. Final approval is not explicitly guaranteed by the source.
+
+## Related Services and Dependencies | الخدمات المرتبطة
+Related Services and Dependencies:
+- Issuance of Heirs Inventory (إصدار حصر الورثة): Upstream service because an existing heirs document number is needed.
+- Issuance of Death Certificate (إصدار شهادة الوفاة): Related supporting documentation mentioned in the requirements.
+- Journey applicability: Conditional service when a newborn needs to be added to an existing heirs document; not a mandatory step for every inheritance journey.
+
+## Important Information | معلومات مهمة
+Important Information:
+The official You Should Know (يجب أن تعرف) tab states that no additional information is currently available.
+
+## Keywords | الكلمات المفتاحية
+Keywords:
+إضافة مولود، إضافة مولود لوثيقة ورثة، مولود، وثيقة ورثة، حصر الورثة، صك حصر الورثة، شهادة الوفاة، الورثة، الشهود، المصادقة، ورث، ميراث، تركة، ناجز، وزارة العدل، newborn, adding a newborn, heirs document, heirs inventory, inheritance, deceased, witnesses, estate, Najiz
+
+## Official Sources | المصادر الرسمية
+Source URL:
+https://moj.gov.sa/ar/eServices/Pages/d12b14d5-3389-4d62-82bc-7b07e056ea8d.aspx
+
+Last Updated:
+14 جمادى الثانية 1448 هـ

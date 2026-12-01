@@ -1,5 +1,5 @@
 """
-chat_server.py - a web chat for asking questions about KFUPM documents.
+chat_server.py - a bilingual web chat for Saudi government procedures.
 
     python chat_server.py            then open http://localhost:8000
 
@@ -90,5 +90,5 @@ class ChatHandler(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     print(f"Building the index for {config.CORPUS_DIR} (first run downloads the embedding model) ...")
     rag.get_store()
-    print(f"KFUPM chat ready: http://localhost:{PORT}  (Ctrl+C to stop)")
+    print(f"Rafeeq chat ready: http://localhost:{PORT}  (Ctrl+C to stop)")
     ThreadingHTTPServer(("127.0.0.1", PORT), ChatHandler).serve_forever()

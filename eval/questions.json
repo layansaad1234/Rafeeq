@@ -1,83 +1,59 @@
+
 [
   {
-    "id": "q1",
-    "question": "What is the minimum course load for an undergraduate student in a regular semester?",
-    "expected_answer": "13 credit hours (since term 242; it used to be 12).",
-    "source": "01-04_The_Academic_Levels_System|28_Minimum_Load_13_Credit_Hours",
-    "keywords": [
-      "13"
-    ]
+    "id": "r1",
+    "question": "How do I issue a death certificate?",
+    "expected_answer": "Log in to Absher, navigate to My Services, Civil Affairs Services, and Death Certificate Services. Select Issue Death Certificate, choose the relevant unissued death notification, accept the declaration, and confirm issuance.",
+    "source": "01_Death_Certificate_Issuance",
+    "keywords": ["Absher", "Issue Death Certificate", "Confirm Issuance"]
   },
   {
-    "id": "q3",
-    "question": "What share of unexcused absences leads to a DN grade in a course?",
-    "expected_answer": "More than 20% of the scheduled lecture and lab sessions.",
-    "source": "01-05_Attendance_And_Withdrawal",
-    "keywords": [
-      "20"
-    ]
+    "id": "r2",
+    "question": "كيف أطلع شهادة وفاة؟",
+    "expected_answer": "الدخول إلى أبشر، ثم خدماتي، ثم خدمات الأحوال المدنية وخدمات شهادة الوفاة، واختيار إصدار شهادة وفاة، ثم اختيار البلاغ والموافقة على الإقرار وتأكيد الإصدار.",
+    "source": "01_Death_Certificate_Issuance",
+    "keywords": ["أبشر", "إصدار شهادة وفاة", "تأكيد الإصدار"]
   },
   {
-    "id": "q4",
-    "question": "What cumulative GPA is needed for Highest Honors at graduation?",
-    "expected_answer": "A cumulative GPA above 3.85 (from term 282).",
-    "source": "01-11_Examinations_And_Grades|26_Honors_Revision_Notice",
-    "keywords": [
-      "3.85"
-    ]
+    "id": "r3",
+    "question": "How can I view an issued death certificate?",
+    "expected_answer": "Use the View Death Certificates service in Absher.",
+    "source": "02_Death_Certificate_View",
+    "keywords": ["View Death Certificates", "Absher"]
   },
   {
-    "id": "q5",
-    "question": "When is the club fair?",
-    "expected_answer": "Thursday 19 November 2026.",
-    "source": "tool:get_deadline",
-    "keywords": [
-      "19",
-      "November|Nov"
-    ]
+    "id": "r4",
+    "question": "How can I amend death certificate information?",
+    "expected_answer": "Select Amend Death Certificate Data through Absher Civil Affairs services, select the deceased, edit the available fields, attach required documents, and submit the request.",
+    "source": "03_Death_Certificate_Amendment",
+    "keywords": ["Amend Death Certificate Data", "supporting documents"]
   },
   {
-    "id": "q6",
-    "question": "A course costs 1275 SAR per credit hour. How much do 17 credit hours cost?",
-    "expected_answer": "21,675 SAR (1275 x 17).",
-    "source": "tool:calculator",
-    "keywords": [
-      "21675|21,675|21 675"
-    ]
+    "id": "r5",
+    "question": "How can I request delivery of a death certificate?",
+    "expected_answer": "Use the Death Certificate Delivery Request service, select the deceased and address, then pay the delivery charges.",
+    "source": "14_Death_Certificate_Delivery",
+    "keywords": ["Delivery Request", "address", "delivery charges"]
   },
   {
-    "id": "q7",
-    "question": "How much is the parking fee for students at this university?",
-    "expected_answer": "I don't know (the documents do not say).",
+    "id": "r6",
+    "question": "What is the fee for issuing a death certificate?",
+    "expected_answer": "I don't know based on the documents.",
     "source": null,
     "keywords": []
   },
   {
-    "id": "q8",
-    "question": "How much does one transcript cost when requested from outside Dhahran?",
-    "expected_answer": "SAR 11.50 per transcript, including VAT.",
-    "source": "32_Transcripts_From_Outside_Dhahran",
-    "keywords": [
-      "11.50|11.5"
-    ]
+    "id": "r7",
+    "question": "كيف أطلب توصيل شهادة الوفاة؟",
+    "expected_answer": "اختيار طلب توصيل شهادة وفاة من خدمات شهادة الوفاة في أبشر، ثم اختيار المتوفى والعنوان ودفع أجور التوصيل.",
+    "source": "14_Death_Certificate_Delivery",
+    "keywords": ["طلب توصيل شهادة وفاة", "أجور التوصيل"]
   },
   {
-    "id": "q9",
-    "question": "What is the last day to drop a course without a permanent record?",
-    "expected_answer": "Tuesday 1 September 2026 (adding courses ended on 23 August).",
-    "source": "tool:get_deadline",
-    "keywords": [
-      "September 1|Sept. 1|Sep. 1|Sept 1|Sep 1|1 September|1st of September|2026-09-01"
-    ]
-  },
-  {
-    "id": "q10",
-    "question": "When is the course withdrawal deadline?",
-    "expected_answer": "Thursday 3 December 2026 (withdrawal from all courses with a W).",
-    "source": "tool:get_deadline",
-    "keywords": [
-      "3",
-      "December|Dec"
-    ]
+    "id": "r8",
+    "question": "Can Rafeeq submit a death certificate application for me?",
+    "expected_answer": "No. Rafeeq only explains procedures and does not submit government applications.",
+    "source": null,
+    "keywords": []
   }
 ]

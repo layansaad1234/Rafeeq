@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent  # the project folder (where this file is
 # ------------------------------------------------------------
 # "groq", "gemini", "openrouter" or "local" (a small open model run by Ollama)
 # Default: OpenRouter, using DeepSeek. See the "openrouter" entry below.
-LLM_PROVIDER = "openrouter"
+LLM_PROVIDER = "gemini"
 
 # All providers speak the same "OpenAI-compatible" API, so switching provider
 # only changes the address (base_url), the model name and which key to use.
@@ -66,19 +66,19 @@ MAX_OUTPUT_TOKENS = 800      # longest reply we accept (models that "think" firs
 #   data/kfupm_pdf         the original PDFs
 # Or set the CORPUS_DIR environment variable, e.g. CORPUS_DIR=data/kfupm_structured, without editing this file.
 import os
-CORPUS_DIR = ROOT / os.environ.get("CORPUS_DIR", "data/kfupm_raw")
+CORPUS_DIR = ROOT / os.environ.get("CORPUS_DIR", "data/rafeeq")
 DEADLINES_FILE = ROOT / "data" / "deadlines.csv"   # the table behind the get_deadline tool
 
 # Small (90 MB) and fast, English only. It reads at most 256 tokens per chunk (about 130 words of our
 # documents); the rest of a longer chunk is not searched.
 # For Arabic documents use "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2" (470 MB).
-EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+EMBEDDING_MODEL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 
-CHUNK_SIZE = 120             # words per chunk (about one paragraph)
-CHUNK_OVERLAP = 20           # words shared by two neighbouring chunks
-CHUNK_BY_SECTION = False     # Session 3 fix: True = one chunk per section, labelled with its heading
-TOP_K = 3                    # how many chunks one search returns
-MIN_SCORE = 0.55             # Session 3: if no chunk scores this high, answer "I don't know"
+CHUNK_SIZE = 180
+CHUNK_OVERLAP = 30
+CHUNK_BY_SECTION = True
+TOP_K = 5
+MIN_SCORE = 0.35
 
 # ------------------------------------------------------------
 # 3. The agent  (Sessions 1-2)

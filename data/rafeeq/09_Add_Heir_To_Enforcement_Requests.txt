@@ -1,0 +1,111 @@
+# إضافة وارث في طلبات تنفيذ مورثه | Adding an Heir to the Deceased's Enforcement Requests
+
+## Service Information | بيانات الخدمة
+Service ID: 09
+Life event: وفاة أحد أفراد الأسرة | Death of a family member
+Knowledge base: Rafeeq
+
+Category:
+Death of a family member
+
+Subcategory:
+Inheritance and estate management
+
+Authority:
+Ministry of Justice (وزارة العدل)
+
+Platform:
+Najiz (ناجز)
+
+Language:
+Arabic
+
+Beneficiaries:
+Individuals
+
+Target Groups:
+Women, elderly people, youth, people with special needs, lawyers, marriage officiants, notaries, and legal representatives
+
+Service Launch Date:
+23 April 2025; application: September 2020
+
+Authentication:
+National Unified Access (النفاذ الوطني)
+
+## Description | وصف الخدمة
+Service Description:
+An electronic service enabling a beneficiary to submit a request to add themselves as an heir to the enforcement requests of a deceased person.
+
+العربية:
+خدمة تتيح للمستفيد تقديم طلب لإضافة نفسه بصفته أحد الورثة في طلبات تنفيذ متوفى.
+
+## Requirements | شروط الخدمة
+Requirements:
+- An heirs inventory deed (صك حصر الورثة) must exist.
+
+العربية:
+- وجود صك حصر الورثة.
+
+## Required Documents | المستندات المطلوبة
+Required Documents:
+The official Required Documents tab states that no documents are required (لا يوجد مستندات مطلوبة). However, the heirs inventory deed must exist and its details must be entered as part of the application.
+
+## Application Steps | خطوات الخدمة
+Steps:
+1. Log in to Najiz using National Unified Access.
+2. Select All Electronic Services (جميع الخدمات الإلكترونية).
+3. Select the Enforcement (التنفيذ) service package.
+4. Open Adding an Heir to the Deceased's Enforcement Requests (إضافة وارث في طلبات تنفيذ مورثه).
+5. Select Submit New Request (تقديم طلب جديد).
+6. Enter the deceased's details and the heirs inventory deed details.
+7. Perform the inquiry (الاستعلام).
+8. Review the deceased's enforcement requests and select the relevant requests.
+9. Enter the additional information required in the request.
+10. Submit the request.
+
+العربية:
+1. تسجيل الدخول إلى ناجز بالنفاذ الوطني
+2. اختيار جميع الخدمات الإلكترونية
+3. اختيار باقة التنفيذ
+4. اختيار إضافة وارث في طلبات تنفيذ مورثه
+5. تقديم طلب جديد
+6. إدخال بيانات المورث وصك حصر الورثة
+7. الاستعلام
+8. استعراض طلبات التنفيذ واختيار المطلوب
+9. إدخال البيانات الإضافية
+10. تقديم الطلب.
+
+## Fees and Duration | الرسوم والمدة
+Service Duration:
+Immediate (فورية)
+
+Fees:
+Free
+
+Deadline:
+Not specified in the provided source
+
+## Service Outcome | مخرجات الخدمة
+Service Outcome:
+Submission of a request to add the beneficiary as an heir to selected enforcement requests belonging to the deceased. Approval is not explicitly guaranteed by the source.
+
+## Related Services and Dependencies | الخدمات المرتبطة
+Related Services and Dependencies:
+- Issuance of Heirs Inventory (إصدار حصر الورثة): Upstream service because an heirs inventory deed is required.
+- Inquiry About Heirs Inventory Document (الاستعلام عن وثيقة حصر الورثة): Related verification service; not explicitly required.
+- Journey applicability: This is a conditional service for heirs seeking to join existing enforcement requests of the deceased, not a mandatory step for every inheritance journey.
+
+## Important Information | معلومات مهمة
+Important Information:
+The official You Should Know (يجب أن تعرف) tab states that no additional information is currently available.
+
+## Keywords | الكلمات المفتاحية
+Keywords:
+إضافة وارث، إضافة وارث في طلبات تنفيذ مورثه، طلبات التنفيذ، تنفيذ المتوفى، حصر الورثة، صك حصر الورثة، ورث، ميراث، تركة، ناجز، وزارة العدل، heir, enforcement requests, deceased, inheritance, heirs inventory, Najiz, estate, judicial enforcement
+
+## Official Sources | المصادر الرسمية
+Source URL:
+https://moj.gov.sa/ar/eServices/Pages/d3061fe4-6bad-4bc1-b38d-63217c7a76b3.aspx
+
+Last Updated:
+7 جمادى الأولى 1448 هـ

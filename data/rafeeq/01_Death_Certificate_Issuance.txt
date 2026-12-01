@@ -1,0 +1,80 @@
+# إصدار شهادة الوفاة | Death Certificate Issuance
+
+## Service Information | بيانات الخدمة
+Service ID: 01
+Life event: وفاة أحد أفراد الأسرة | Death of a family member
+Knowledge base: Rafeeq
+
+Category | الفئة الرئيسية:
+Death of a family member | وفاة أحد أفراد الأسرة
+
+Subcategory | الفئة الفرعية:
+Death registration and documentation | تسجيل الوفاة وتوثيقها
+
+بيانات الخدمة | Service information:
+Life event: وفاة أحد أفراد الأسرة | Death of a family member
+Agency: وزارة الداخلية - الأحوال المدنية | Ministry of Interior - Civil Affairs
+Platform: منصة وتطبيق أبشر | Absher website and application
+Target users: المواطن المسجل والمفعل بمنصة أبشر | Citizens with registered and activated Absher accounts.
+Availability: 24/7 (not a guaranteed processing duration).
+Languages: عربي وإنجليزي | Arabic and English.
+Launch date: 2023-01-01.
+
+## Description | وصف الخدمة
+وصف الخدمة | Description:
+تتيح هذه الخدمة للمستفيد تسجيل واقعة الوفاة إلكترونياً لأحد الأقارب من الدرجة الأولى أو العاملين أو المحضونين، وذلك بعد التبليغ الإلكتروني من قبل المستشفى.
+The service enables electronic death registration for a first-degree relative, worker or person under custody after electronic notification by the hospital.
+
+## Requirements | شروط الخدمة
+المتطلبات السابقة | Prerequisites:
+التبليغ الإلكتروني عن الوفاة من قبل المستشفى.
+The hospital must electronically report the death before certificate issuance. An activated Absher account is required for the stated target users.
+
+شروط الاستخدام | Terms of use:
+لا يوجد. No additional terms are listed in this tab. The eligibility and prerequisite stated above still apply.
+
+## Required Documents | المستندات المطلوبة
+المستندات المطلوبة | Required documents:
+لا يوجد. No documents are listed as required on this service page.
+
+## Application Steps | خطوات الخدمة
+الخطوات | Application steps:
+1. الدخول على منصة أبشر - خدماتي - خدمات الأحوال المدنية - خدمات شهادة الوفاة.
+2. اختيار إصدار شهادة وفاة.
+3. يتم عرض بلاغات الوفاة التي لم يصدر لها شهادة وفاة.
+4. اختيار أحد البلاغات.
+5. الموافقة على الإقرار واختيار "تأكيد الإصدار".
+6. يتم إصدار الشهادة إلكترونياً.
+
+English translation:
+1. Log in to Absher and navigate to My Services, Civil Affairs Services, then Death Certificate Services.
+2. Select Issue Death Certificate.
+3. View death notifications for which a certificate has not been issued.
+4. Select the relevant notification.
+5. Accept the declaration and select Confirm Issuance.
+6. The certificate is issued electronically.
+
+## Fees and Duration | الرسوم والمدة
+الرسوم والمواعيد | Fees and deadlines:
+رسوم الخدمة: غير متوفر. Fee information is unavailable; this does not establish that the service is free.
+الموعد النهائي: غير مذكور في الصفحة. No application deadline is specified on the page.
+
+## Service Outcome | مخرجات الخدمة
+Not specified in the collected record. | غير محدد في السجل المتاح.
+
+## Related Services and Dependencies | الخدمات المرتبطة
+Not specified in the collected record. | غير محدد في السجل المتاح.
+
+## Important Information | معلومات مهمة
+Not specified in the collected record. | غير محدد في السجل المتاح.
+
+## Keywords | الكلمات المفتاحية
+إصدار شهادة الوفاة، Death Certificate Issuance
+
+## Official Sources | المصادر الرسمية
+المصدر الرسمي | Official source:
+https://moi.gov.sa/Pages/ElectronicServicesDetails/death-certificate-issuance?page=1&flag=National+ID&sortDirection=asc
+Service platform: https://www.absher.sa
+Last modified | تاريخ آخر تعديل: 04/10/2026 - 08:58 ص بتوقيت السعودية (UTC+3).
+Date interpretation: 4 October 2026 (DD/MM/YYYY).
+Date accessed | تاريخ الاطلاع: 2026-12-01.

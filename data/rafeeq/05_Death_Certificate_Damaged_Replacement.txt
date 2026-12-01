@@ -1,0 +1,122 @@
+# طلب شهادة وفاة بدل تالف للمواطنين | Damaged Death Certificate Replacement for Citizens
+
+## Service Information | بيانات الخدمة
+Service ID: 05
+Life event: وفاة أحد أفراد الأسرة | Death of a family member
+Knowledge base: Rafeeq
+
+Category:
+Death of a family member
+
+Subcategory:
+Death registration and documentation
+
+Government Agency:
+وزارة الداخلية - الأحوال المدنية
+
+Platform:
+أبشر أفراد
+
+Target Audience:
+الأفراد، المواطنون.
+
+Service Channels:
+بوابة إلكترونية - منصة أبشر أفراد.
+
+Service Language:
+غير محدد في المعلومات المتاحة.
+
+https:
+//my.gov.sa/
+
+https:
+//www.absher.sa/
+
+## Description | وصف الخدمة
+Description:
+هي خدمة تتيح للمستخدمين إصدار شهادة وفاة بدل تالف لأحد أفراد الأسرة للمواطنين بشكل إلكتروني دون الحاجة لزيارة إحدى مكاتب الأحوال المدنية.
+
+English translation:
+Request a replacement for a damaged death certificate for a citizen family member through Absher.
+
+## Requirements | شروط الخدمة
+Prerequisites:
+- وجود شهادة وفاة سابقة تعرضت للتلف، حسب طبيعة الخدمة.
+- رفع بلاغ التلف، حسب خطوات الخدمة.
+- الحصول على صك الوكالة وحصر الورثة من وزارة العدل، حسب قسم المستندات المطلوبة.
+
+English translation:
+- Published conditions are inconsistent: they refer to lost replacement. See data quality notes
+- do not treat them as verified damage-specific rules.
+
+## Required Documents | المستندات المطلوبة
+Required Documents:
+- نسخة من صك الوكالة الصادر من وزارة العدل.
+- نسخة من حصر الورثة الصادر من وزارة العدل.
+
+## Application Steps | خطوات الخدمة
+Service Steps:
+1. يقوم المستخدم بالدخول على منصة أبشر أفراد.
+2. يقوم المستخدم بالنقر على خدماتي، ثم الأحوال المدنية، ثم خدمات شهادة الوفاة.
+3. يقوم المستخدم بالنقر على خدمة "طلب شهادة وفاة بدل تالف".
+4. يقوم المستخدم باختيار المتوفى من أحد أفراد الأسرة.
+5. يقوم المستخدم برفع بلاغ التلف ورفع المرفقات اللازمة والإقرار بصحة البلاغ والنقر على "التالي".
+6. يقوم المستخدم باختيار العنوان والنقر على "الدفع".
+7. يقوم المستخدم بدفع أجور التوصيل.
+8. يقوم النظام بإرسال الطلب بنجاح لتتم معالجته من قبل المسؤول لدى وكالة وزارة الداخلية للأحوال المدنية.
+
+Requirements (as published; see Data Quality Note):
+1. عدم وجود غرامات مسجلة من قبل الأحوال المدنية على مقدم الطلب.
+2. يجب أن يكون مقدم الطلب والمتوفى سعودي الجنسية.
+3. يجب الإبلاغ عن فقدان الشهادة لاستكمال الخدمة.
+4. يجب إرفاق نسخة من صك الوكالة وحصر الورثة الصادرة من وزارة العدل.
+5. يمكن طلب بدل مفقود لشهادة الوفاة لأحد الأقارب من الدرجة الأولى (الأم، الأب، الأبناء، الزوج، الزوجة).
+6. يمكن طلب بدل مفقود لشهادة الوفاة فقط في حال وجود شهادة ورقية مسبقاً.
+7. لا يمكن طلب بدل مفقود إذا كان هناك طلب قائم لنفس المتوفى في خدمة طلب توصيل شهادة وفاة أو خدمة طلب شهادة وفاة بدل تالف.
+
+English translation:
+1. Log in to Absher Individuals
+2. open My Services, Civil Affairs, Death Certificate Services
+3. select damaged replacement
+4. select deceased family member
+5. submit damage report and attachments and confirm declaration
+6. select address and payment
+7. pay delivery charges
+8. submit for Civil Affairs processing.
+
+## Fees and Duration | الرسوم والمدة
+Service Duration:
+فوري، حسب صفحة الخدمة.
+
+Service Fees:
+توجد أجور توصيل، ولم يتم تحديد قيمتها في المعلومات المتاحة.
+
+Deadline:
+غير مذكور في المعلومات المتاحة.
+
+## Service Outcome | مخرجات الخدمة
+Service Outcome:
+إرسال طلب إصدار شهادة وفاة بدل تالف لمعالجته من قبل وكالة وزارة الداخلية للأحوال المدنية.
+
+## Related Services and Dependencies | الخدمات المرتبطة
+Not specified in the collected record. | غير محدد في السجل المتاح.
+
+## Important Information | معلومات مهمة
+Not specified in the collected record. | غير محدد في السجل المتاح.
+
+## Keywords | الكلمات المفتاحية
+طلب شهادة وفاة بدل تالف للمواطنين، Damaged Death Certificate Replacement for Citizens
+
+## Official Sources | المصادر الرسمية
+Source:
+المنصة الوطنية الموحدة GOV.SA
+
+Last Updated:
+Not provided.
+
+Collection Date:
+01/12/2026
+
+## Data Quality Notes | ملاحظات جودة البيانات
+Data Quality Note:
+The official requirements section refers to lost death certificate replacement rather than damaged death certificate replacement. The requirements have been preserved as published but must not be presented as confirmed damage-specific conditions without verification. The service steps explicitly require a damage report (بلاغ التلف), rather than a loss report (بلاغ الفقدان). The exact service page URL and last modification date were not provided.

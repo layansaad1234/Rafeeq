@@ -1,149 +1,234 @@
+
 """
-tools.py - Session 1: the tool registry.
-
-A tool is a normal Python function that the agent may ask us to run. The LLM cannot run
-code; it can only write a request such as
-
-    {"tool": "calculator", "args": {"expression": "50 * 3"}}
-
-The registry (TOOLS) lists every tool with a description and its arguments, so we can
-  1. tell the LLM which tools exist   -> describe_tools()
-  2. check each request before running it -> validate_call()
-  3. run it                           -> run_tool()
-
-Tools here: search_docs (Session 3 as a tool), calculator and get_deadline. The shared
-conversation loop lives in agent.py and calls the registry helpers defined here.
+Rafeeq tools:
+- search_docs: semantic search across the procedure documents
+- list_services: list the procedures available in the knowledge base
+- get_service_details: retrieve the chunks belonging to a selected procedure
 """
+
 import ast
-import csv
 import operator
-from datetime import date, datetime
+import re
+from pathlib import Path
 
 import answer
 import config
 import rag
 
 
-# ---------------------------------------------------------------- tool 1: document search
+# ------------------------------------------------------------
+# Tool 1: Search the knowledge base
+# ------------------------------------------------------------
+
 def search_docs(query):
-    """Search the documents (the index from Session 3) and return the best chunks, labelled."""
-    hits = [hit for hit in rag.search(rag.get_store(), query) if hit["score"] >= config.MIN_SCORE]
+    """Search procedure documents and return relevant passages with source IDs."""
+    hits = [
+        hit for hit in rag.search_docs(query, k=config.TOP_K)
+        if hit["score"] >= config.MIN_SCORE
+    ]
+
     if not hits:
-        return "No matching documents."
+        return "No matching documents were found."
+
     return answer.format_sources(hits)
 
 
-# ---------------------------------------------------------------- tool 2: calculator
-OPERATORS = {
-    ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul,
-    ast.Div: operator.truediv, ast.Pow: operator.pow, ast.Mod: operator.mod,
-    ast.USub: operator.neg, ast.UAdd: operator.pos,
-}
+# ------------------------------------------------------------
+# Tool 2: List available procedures
+# ------------------------------------------------------------
+
+def list_services():
+    """List the procedure documents available to Rafeeq."""
+    documents = rag.load_documents()
+
+    if not documents:
+        return "No procedure documents are currently available."
+
+    names = []
+    for doc in documents:
+        title = Path(doc["source"]).stem.replace("_", " ").replace("-", " ")
+        names.append(f"- {title} ({doc['source']})")
+
+    return "Available procedures:\n" + "\n".join(names)
 
 
-def calculator(expression):
-    """Work out an arithmetic expression such as '12 * (3 + 4)'.
-    We never use eval(): it would let the LLM run any Python code it likes."""
+# ------------------------------------------------------------
+# Tool 3: Retrieve a specific procedure
+# ------------------------------------------------------------
 
-    def evaluate(node):
-        if isinstance(node, ast.Constant) and isinstance(node.value, (int, float)):
-            return node.value
-        if isinstance(node, ast.BinOp) and type(node.op) in OPERATORS:
-            left, right = evaluate(node.left), evaluate(node.right)
-            if isinstance(node.op, ast.Pow) and abs(right) > 100:
-                raise ValueError("exponent too large")
-            return OPERATORS[type(node.op)](left, right)
-        if isinstance(node, ast.UnaryOp) and type(node.op) in OPERATORS:
-            return OPERATORS[type(node.op)](evaluate(node.operand))
-        raise ValueError(f"'{ast.unparse(node)}' is not allowed; use numbers and + - * / ** ( )")
+def get_service_details(service_name):
+    """Retrieve a procedure using its Arabic or English name."""
+    store = rag.get_store()
+    query = service_name.strip().lower()
 
-    result = evaluate(ast.parse(expression, mode="eval").body)
-    return round(result, 6) if isinstance(result, float) else result
+    if not query:
+        return "Please provide a procedure name."
+
+    aliases = {
+        "إصدار شهادة وفاة": "01_Death_Certificate_Issuance.txt",
+        "إصدار شهادة الوفاة": "01_Death_Certificate_Issuance.txt",
+        "death certificate issuance": "01_Death_Certificate_Issuance.txt",
+
+        "عرض شهادة الوفاة": "02_Death_Certificate_View.txt",
+        "view death certificate": "02_Death_Certificate_View.txt",
+
+        "تعديل بيانات شهادة الوفاة": "03_Death_Certificate_Amendment.txt",
+        "death certificate amendment": "03_Death_Certificate_Amendment.txt",
+
+        "شهادة وفاة بدل مفقود": "04_Death_Certificate_Lost_Replacement.txt",
+        "lost death certificate replacement": "04_Death_Certificate_Lost_Replacement.txt",
+
+        "شهادة وفاة بدل تالف": "05_Death_Certificate_Damaged_Replacement.txt",
+        "damaged death certificate replacement": "05_Death_Certificate_Damaged_Replacement.txt",
+
+        "حساب المواريث": "06_Inheritance_Calculator.txt",
+        "inheritance calculator": "06_Inheritance_Calculator.txt",
+
+        "الاستعلام عن وثيقة حصر الورثة": "07_Heirs_Inventory_Document_Inquiry.txt",
+        "heirs inventory document inquiry": "07_Heirs_Inventory_Document_Inquiry.txt",
+
+        "إصدار حصر الورثة": "08_Heirs_Inventory_Issuance.txt",
+        "issuance of heirs inventory": "08_Heirs_Inventory_Issuance.txt",
+
+        "إضافة وارث في طلبات تنفيذ مورثه": "09_Add_Heir_To_Enforcement_Requests.txt",
+        "adding an heir to enforcement requests": "09_Add_Heir_To_Enforcement_Requests.txt",
+
+        "إضافة مولود لوثيقة ورثة": "10_Add_Newborn_To_Heirs_Document.txt",
+        "adding a newborn to an heirs document": "10_Add_Newborn_To_Heirs_Document.txt",
+
+        "طلب رقمنة وثيقة حصر الورثة": "11_Digitize_Heirs_Inventory_Document.txt",
+        "digitize heirs inventory document": "11_Digitize_Heirs_Inventory_Document.txt",
+
+        "إصدار حصر تركة": "12_Estate_Inventory.txt",
+        "estate inventory issuance": "12_Estate_Inventory.txt",
+
+        "قسمة تركة اتفاقية": "13_Consensual_Estate_Division.txt",
+        "consensual estate division": "13_Consensual_Estate_Division.txt",
+
+        "طلب توصيل شهادة وفاة": "14_Death_Certificate_Delivery.txt",
+        "death certificate delivery": "14_Death_Certificate_Delivery.txt",
+    }
+
+    target = aliases.get(query)
+
+    matching_sources = []
+
+    for chunk in store["chunks"]:
+        source = chunk["source"]
+        title = Path(source).stem.replace("_", " ").replace("-", " ").lower()
+
+        if target and source == target:
+            if source not in matching_sources:
+                matching_sources.append(source)
+        elif not target and (query in title or query in source.lower()):
+            if source not in matching_sources:
+                matching_sources.append(source)
+
+    if not matching_sources:
+        return (
+            f"No exact procedure match was found for '{service_name}'. "
+            "Use list_services to see available procedures, "
+            "or search_docs to search by topic."
+        )
+
+    results = []
+
+    for source in matching_sources:
+        for chunk in store["chunks"]:
+            if chunk["source"] == source:
+                results.append(
+                    f"[{chunk['id']}]\n{chunk['text']}"
+                )
+
+    return "\n\n".join(results[:8])
 
 
-# ---------------------------------------------------------------- tool 3: deadline lookup
-def load_deadlines():
-    """Read data/deadlines.csv (config.DEADLINES_FILE): {name: row}, each row with 'date' and 'note'."""
-    with open(config.DEADLINES_FILE, encoding="utf-8") as f:
-        return {row["name"]: row for row in csv.DictReader(f)}
 
+# ------------------------------------------------------------
+# Tool registry
+# ------------------------------------------------------------
 
-def find_deadline(name, deadlines):
-    """The deadline called `name`, ignoring upper/lower case ("final exams begin" finds
-    "Final exams begin"), or None if there is none."""
-    for known in deadlines:
-        if known.lower() == name.strip().lower():
-            return known
-    return None
-
-
-def parse_date(text):
-    """Read a date written as YYYY-MM-DD, e.g. 2026-11-26."""
-    return datetime.strptime(text, "%Y-%m-%d").date()
-
-
-def get_deadline(name):
-    """Find a deadline by name and say how many days are left."""
-    deadlines = load_deadlines()
-    found = find_deadline(name, deadlines)
-    if found is None:
-        return f"No deadline called '{name}'."
-    row = deadlines[found]
-    try:
-        day = parse_date(row["date"])
-    except ValueError:
-        return f"The date of '{found}' in deadlines.csv is not a valid YYYY-MM-DD date."
-    days_left = (day - date.today()).days
-    note = f" {row['note']}." if row.get("note") else ""
-    return f"{row['name']}: {day:%A %d %B %Y} ({days_left} days from today).{note}"
-
-
-# ---------------------------------------------------------------- the registry
 TOOLS = {
     "search_docs": {
         "function": search_docs,
-        "description": "Search the documents. Returns the most relevant passages, each labelled with its source.",
+        "description": (
+            "Search the Rafeeq procedure documents by meaning or topic. "
+            "Returns relevant passages with citation IDs."
+        ),
         "args": {"query": str},
     },
-    "calculator": {
-        "function": calculator,
-        "description": "Work out an arithmetic expression, e.g. '12 * (3 + 4)'.",
-        "args": {"expression": str},
+    "list_services": {
+        "function": list_services,
+        "description": (
+            "List the procedure documents available in Rafeeq's knowledge base."
+        ),
+        "args": {},
     },
-    "get_deadline": {
-        "function": get_deadline,
-        "description": "Look up the date of a named deadline or event, and how many days are left.",
-        "args": {"name": str},
+    "get_service_details": {
+        "function": get_service_details,
+        "description": (
+            "Retrieve the contents of a specific procedure document. "
+            "Use a procedure name or filename from list_services."
+        ),
+        "args": {"service_name": str},
     },
 }
 
 
 def describe_registry(registry):
-    """Describe any registry with the standard tool metadata shape."""
+    """Describe the registered tools for the language model."""
     lines = []
+
     for name, tool in registry.items():
-        args = ", ".join(f"{arg}: {kind.__name__}" for arg, kind in tool["args"].items())
+        args = ", ".join(
+            f"{arg}: {kind.__name__}"
+            for arg, kind in tool["args"].items()
+        )
         lines.append(f"- {name}({args}): {tool['description']}")
+
     return "\n".join(lines)
 
 
 def describe_tools():
-    """Describe the Q&A agent's tools for its system prompt."""
     return describe_registry(TOOLS)
 
 
 def validate_call(call):
-    """Check a tool call from the LLM before we run it.
-    Returns None when it is fine, or an error message the LLM can read and fix."""
-    # TODO (Session 1): check the tool name, that args is a dict, and that the arguments match TOOLS
-    return None  # no checks yet: every call is accepted
+    """Validate the tool name and arguments before execution."""
+    if not isinstance(call, dict):
+        return "Tool call must be a JSON object."
+
+    tool_name = call.get("tool")
+    if tool_name not in TOOLS:
+        return f"Unknown tool: {tool_name}"
+
+    args = call.get("args", {})
+    if not isinstance(args, dict):
+        return "Tool arguments must be a JSON object."
+
+    expected = TOOLS[tool_name]["args"]
+
+    missing = set(expected) - set(args)
+    extra = set(args) - set(expected)
+
+    if missing:
+        return f"Missing arguments: {', '.join(sorted(missing))}"
+
+    if extra:
+        return f"Unexpected arguments: {', '.join(sorted(extra))}"
+
+    for name, expected_type in expected.items():
+        if not isinstance(args[name], expected_type):
+            return f"Argument '{name}' must be {expected_type.__name__}."
+
+    return None
 
 
 def run_tool(call):
-    """Run one (already validated) tool call. Errors inside the tool come back as text,
-    so the agent can read them instead of crashing."""
+    """Run a validated tool and return its output as text."""
     tool = TOOLS[call["tool"]]
+
     try:
-        return str(tool["function"](**call["args"]))
-    except Exception as e:
-        return f"Error from {call['tool']}: {e}"
+        return str(tool["function"](**call.get("args", {})))
+    except Exception as error:
+        return f"Error from {call['tool']}: {error}"

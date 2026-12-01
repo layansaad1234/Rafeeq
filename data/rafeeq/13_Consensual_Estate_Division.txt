@@ -1,0 +1,138 @@
+# قسمة تركة اتفاقية | Consensual Estate Division
+
+## Service Information | بيانات الخدمة
+Service ID: 13
+Life event: وفاة أحد أفراد الأسرة | Death of a family member
+Knowledge base: Rafeeq
+
+Category:
+Death of a family member
+
+Subcategory:
+Inheritance and estate management
+
+Authority:
+Ministry of Justice (وزارة العدل)
+
+Platform:
+Estate Platform (منصة التركات)
+
+Service URL:
+https://merath.najiz.sa/online-services/estate-division-service
+
+Language:
+Arabic
+
+Beneficiaries:
+Individuals
+
+Target Groups:
+Women, elderly people, and youth
+
+Service Launch Date:
+20 December 2024; application: September 2020
+
+Authentication:
+National Unified Access (النفاذ الوطني الموحد)
+
+## Description | وصف الخدمة
+Service Description:
+An electronic service enabling beneficiaries to distribute the deceased's funds and assets among heirs according to Islamic inheritance shares and applicable laws and regulations.
+
+العربية:
+خدمة تتيح توزيع أموال وأصول المورث بين الورثة وفق الأنصبة الشرعية والأنظمة واللوائح.
+
+## Requirements | شروط الخدمة
+Requirements:
+- An existing heirs inventory document (وثيقة حصر ورثة).
+- An existing estate inventory document (وثيقة حصر تركة).
+- Assets eligible for division.
+- The applicant must be one of the heirs.
+
+العربية:
+- وجود وثيقة حصر ورثة
+- وجود وثيقة حصر تركة
+- وجود أصول قابلة للقسمة
+- أن يكون مقدم الطلب أحد الورثة.
+
+## Required Documents | المستندات المطلوبة
+Required Documents:
+The Required Documents tab was not provided. The requirements explicitly specify an heirs inventory document and an estate inventory document; whether separate uploads are required is not specified.
+
+## Application Steps | خطوات الخدمة
+Steps:
+1. Log in to the Estate Platform using National Unified Access.
+2. Select Electronic Services (الخدمات الإلكترونية).
+3. Select Consensual Estate Division (قسمة تركة اتفاقية).
+4. Select Start Service (بدء الخدمة).
+5. The system displays completed estate inventory requests for which division has not started.
+6. Select the estate inventory request to be divided.
+7. The system displays associated asset types; select the asset type to divide.
+8. First: Division of cash assets (قسمة الموجودات النقدية).
+9. The system displays the proposed cash asset division details.
+10. Review the proposed division request details.
+11. Complete the declaration, undertaking, and authentication through National Unified Access.
+12. Submit the division request; track its status and other heirs' responses.
+13. Second: Division of investment assets (قسمة الموجودات الاستثمارية).
+14. View investment assets associated with the estate inventory.
+15. Choose transfer or sale for each investment asset according to approved rules.
+16. Review the proposed division request details.
+17. Complete the declaration, undertaking, and authentication through National Unified Access.
+18. Submit the division request; track its status and other heirs' responses.
+19. Third: Division of real estate (قسمة العقارات).
+20. View real estate associated with the estate inventory.
+21. Choose transfer or sale for each property according to applicable approved legal conditions.
+22. Review division details for each property.
+23. Complete the declaration, undertaking, and authentication through National Unified Access.
+24. Submit the division request; track its status and other heirs' responses.
+
+العربية:
+1. الدخول إلى منصة التركات بالنفاذ الوطني الموحد
+2. اختيار الخدمات الإلكترونية
+3. اختيار قسمة تركة اتفاقية
+4. بدء الخدمة
+5. عرض طلبات حصر التركة المكتملة التي لم تبدأ قسمتها
+6. اختيار طلب الحصر
+7. اختيار نوع الأصل
+8. قسمة النقد: عرض القسمة المقترحة ومراجعتها والإقرار والتعهد والمصادقة بالنفاذ وتقديم الطلب ومتابعة استجابات الورثة
+9. قسمة الاستثمارات: عرض الأصول واختيار النقل أو البيع وفق الضوابط ومراجعة القسمة والمصادقة والإقرار والتعهد وتقديم الطلب ومتابعته
+10. قسمة العقارات: عرض العقارات واختيار النقل أو البيع وفق الشروط النظامية ومراجعة القسمة لكل عقار والإقرار والتعهد والمصادقة وتقديم الطلب ومتابعته.
+
+## Fees and Duration | الرسوم والمدة
+Service Duration:
+14 days (14 أيام)
+
+Fees:
+Free
+
+Deadline:
+Not specified in the provided source
+
+## Service Outcome | مخرجات الخدمة
+Service Outcome:
+Submission of a consensual estate division request, with the ability to track its status and other heirs' responses. Submission does not itself establish that division is complete.
+
+## Related Services and Dependencies | الخدمات المرتبطة
+Related Services and Dependencies:
+- Issuance of Heirs Inventory (إصدار حصر الورثة): Provides the required heirs inventory document.
+- Estate Inventory (حصر التركة): Provides the required estate inventory document. The service displays completed inventory requests whose division has not started.
+- Inheritance Calculator (حساب المواريث): Related informational service for calculating inheritance shares; not stated as a prerequisite.
+- Journey applicability: Conditional service for heirs seeking consensual division of eligible estate assets after completing estate inventory.
+
+## Important Information | معلومات مهمة
+Important Information:
+The You Should Know (يجب أن تعرف) tab was not provided. The steps describe separate procedures for cash, investment assets, and real estate, depending on the asset type selected.
+
+## Keywords | الكلمات المفتاحية
+Keywords:
+قسمة تركة اتفاقية، قسمة التركة، تقسيم الميراث، توزيع التركة، توزيع أموال المتوفى، حصر التركة، حصر الورثة، الأنصبة الشرعية، الموجودات النقدية، الموجودات الاستثمارية، العقارات، نقل الأصول، بيع الأصول، الورثة، منصة التركات، ناجز، وزارة العدل، consensual estate division, inheritance distribution, estate inventory, heirs, cash assets, investment assets, real estate, asset transfer, asset sale
+
+## Official Sources | المصادر الرسمية
+Source URL:
+https://moj.gov.sa/ar/eServices/Pages/f49aa181-459d-4d5f-b48c-64d092b919e6.aspx
+
+Service Level Agreement:
+https://www.moj.gov.sa/ar/Ministry/Pages/sla.aspx
+
+Last Updated:
+7 جمادى الأولى 1448 هـ

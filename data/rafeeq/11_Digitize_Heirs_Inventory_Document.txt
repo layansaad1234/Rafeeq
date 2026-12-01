@@ -1,0 +1,109 @@
+# طلب رقمنة وثيقة حصر الورثة | Request to Digitize an Heirs Inventory Document
+
+## Service Information | بيانات الخدمة
+Service ID: 11
+Life event: وفاة أحد أفراد الأسرة | Death of a family member
+Knowledge base: Rafeeq
+
+Category:
+Death of a family member
+
+Subcategory:
+Inheritance and estate management
+
+Authority:
+Ministry of Justice (وزارة العدل)
+
+Platform:
+Najiz portal (منصة ناجز)
+
+Language:
+Arabic
+
+Beneficiaries:
+Individuals
+
+Target Groups:
+Youth, women, elderly people, and people with special needs
+
+Service Launch Date:
+7 December 2021; application: September 2020
+
+Authentication:
+National Unified Access (النفاذ الوطني)
+
+## Description | وصف الخدمة
+Service Description:
+An electronic service enabling the beneficiary to obtain a new electronic heirs inventory document with a new number for paper deeds issued by the court.
+
+العربية:
+خدمة تتيح إصدار وثيقة حصر ورثة إلكترونية جديدة برقم جديد للصكوك الورقية الصادرة من المحكمة.
+
+## Requirements | شروط الخدمة
+Requirements:
+- The beneficiary must have a Najiz account.
+- Attach clear images of the front and back of the heirs inventory deed.
+
+العربية:
+- وجود حساب للمستفيد في ناجز
+- إرفاق صور واضحة لصك حصر الورثة من الأمام والخلف.
+
+## Required Documents | المستندات المطلوبة
+Required Documents:
+The official Required Documents tab states that no documents are required (لا يوجد مستندات مطلوبة). However, the Requirements and Steps sections explicitly require clear images of both sides of the paper heirs inventory deed. Both statements are retained.
+
+## Application Steps | خطوات الخدمة
+Steps:
+1. Log in to Najiz using National Unified Access.
+2. Select All Electronic Services (جميع الخدمات الإلكترونية).
+3. Select the Social Cases (الحالات الاجتماعية) package.
+4. Open the Digitization of Heirs Inventory Document (رقمنة وثيقة حصر الورثة) service.
+5. Select Submit New Request (تقديم طلب جديد).
+6. Enter the applicant's details, deed details, and deceased person's details, and attach images of the front and back of the deed.
+7. Submit the request for verification and matching by the competent court.
+8. An electronic heirs inventory document is issued.
+
+العربية:
+1. تسجيل الدخول إلى ناجز بالنفاذ الوطني
+2. اختيار جميع الخدمات الإلكترونية
+3. اختيار باقة الحالات الاجتماعية
+4. اختيار رقمنة وثيقة حصر الورثة
+5. تقديم طلب جديد
+6. إدخال بيانات مقدم الطلب والصك والمتوفى وإرفاق صور الصك من الأمام والخلف
+7. إرسال الطلب للتحقق والمطابقة من المحكمة المختصة
+8. إصدار وثيقة إلكترونية.
+
+## Fees and Duration | الرسوم والمدة
+Service Duration:
+3 days (3 أيام)
+
+Fees:
+Free
+
+Deadline:
+Not specified in the provided source
+
+## Service Outcome | مخرجات الخدمة
+Service Outcome:
+Issuance of a new electronic heirs inventory document with a new number following verification and matching by the competent court.
+
+## Related Services and Dependencies | الخدمات المرتبطة
+Related Services and Dependencies:
+- Issuance of Heirs Inventory (إصدار حصر الورثة): Related service for obtaining an heirs inventory document.
+- Inquiry About an Heirs Inventory Document (الاستعلام عن وثيقة حصر الورثة): Related downstream service; its supplied requirements specify applying for digitization first.
+- Journey applicability: Conditional service for beneficiaries who already possess a paper heirs inventory deed issued by a court; not mandatory for every inheritance journey.
+
+## Important Information | معلومات مهمة
+Important Information:
+The official You Should Know (يجب أن تعرف) tab states that no additional information is currently available.
+
+## Keywords | الكلمات المفتاحية
+Keywords:
+رقمنة وثيقة حصر الورثة، طلب رقمنة وثيقة حصر الورثة، رقمنة صك حصر الورثة، صك ورقي، صك إلكتروني، وثيقة ورثة، حصر الورثة، الورثة، ورث، ميراث، تركة، ناجز، وزارة العدل، digitization, heirs inventory, paper deed, electronic heirs document, inheritance, estate, Najiz
+
+## Official Sources | المصادر الرسمية
+Source URL:
+Not provided in the supplied screenshot
+
+Last Updated:
+7 جمادى الأولى 1448 هـ

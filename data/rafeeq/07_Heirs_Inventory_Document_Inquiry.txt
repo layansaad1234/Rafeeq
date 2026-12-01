@@ -1,0 +1,128 @@
+# الاستعلام عن وثيقة حصر الورثة | Heirs Inventory Document Inquiry
+
+## Service Information | بيانات الخدمة
+Service ID: 07
+Life event: وفاة أحد أفراد الأسرة | Death of a family member
+Knowledge base: Rafeeq
+
+Category:
+Death of a family member
+
+Subcategory:
+Inheritance and estate management
+
+Government Agency:
+وزارة العدل
+
+Platform:
+ناجز
+
+Target Audience:
+المستفيدون من خدمة الاستعلام عن صكوك حصر الورثة. لم تحدد فئات إضافية في المعلومات المتاحة.
+
+Service Channels:
+بوابة ناجز الإلكترونية.
+
+Service Language:
+غير محدد في المعلومات المتاحة.
+
+https:
+//najiz.sa/applications/heirs-inventory/olddeed
+
+https:
+//www.moj.gov.sa/ar/Ministry/Pages/sla.aspx
+
+## Description | وصف الخدمة
+Description:
+خدمة إلكترونية تتيح للمستفيد الاستعلام عن صكوك حصر الورثة المرقمنة. لرقمنة صك حصر الورثة، يرجى تقديم طلب عبر خدمة رقمنة صك حصر الورثة.
+
+English translation:
+Inquire about digitized heirs inventory deeds.
+
+## Requirements | شروط الخدمة
+Requirements:
+- وجود حساب في النفاذ الوطني الموحد (أبشر).
+- يلزم للاستفادة من هذه الخدمة التقدم ابتداءً بطلب خدمة رقمنة صك حصر الورثة.
+- إرفاق صور لصك حصر الورثة من الأمام والخلف بشكل واضح.
+- بيانات مقدم الطلب.
+- بيانات الصك غير الإلكتروني.
+- صور الصك غير الإلكتروني من الأمام والخلف.
+- بيانات المتوفى.
+
+Prerequisites:
+- وجود حساب في النفاذ الوطني الموحد.
+- التقدم أولاً بطلب خدمة رقمنة صك حصر الورثة.
+- توفر بيانات مقدم الطلب والصك والمتوفى وصور الصك.
+
+English translation:
+- National Access account
+- apply for digitization first
+- provide clear images of both sides of paper deed and applicant, deed and deceased details.
+
+## Required Documents | المستندات المطلوبة
+Required Documents:
+- صور واضحة لصك حصر الورثة غير الإلكتروني من الأمام والخلف، حسب شروط الخدمة.
+لم يتم توفير محتوى تبويب المستندات المطلوبة بشكل مستقل.
+
+## Application Steps | خطوات الخدمة
+Service Steps:
+1. تسجيل الدخول على بوابة ناجز بحساب النفاذ الوطني.
+2. اختيار جميع الخدمات الإلكترونية.
+3. اختيار باقة (خدمات التحقق).
+4. الدخول إلى خدمة (الاستعلام عن وثيقة حصر الورثة).
+5. الضغط على أيقونة (تقديم طلب جديد).
+6. إدخال البيانات المطلوبة (بيانات مقدم الطلب، بيانات الصك، بيانات المتوفى).
+7. إرفاق صورة صك حصر الورثة من الأمام والخلف.
+8. الضغط على أيقونة (تحقق).
+9. يتم إشعار المستفيد برسالة نصية بنجاح مطابقة الصك إلكترونيًا.
+
+English translation:
+1. Log in to Najiz using National Access
+2. choose all electronic services
+3. choose verification
+4. open heirs inventory inquiry
+5. submit new request
+6. enter applicant, deed and deceased details
+7. attach front and back images
+8. select verify
+9. receive SMS confirming matching.
+
+## Fees and Duration | الرسوم والمدة
+Service Duration:
+غير مذكور في المعلومات المتاحة.
+
+Service Fees:
+غير مذكورة في المعلومات المتاحة.
+
+Deadline:
+غير مذكور في المعلومات المتاحة.
+
+## Service Outcome | مخرجات الخدمة
+Service Outcome:
+إشعار المستفيد برسالة نصية بنجاح مطابقة الصك إلكترونيًا.
+
+## Related Services and Dependencies | الخدمات المرتبطة
+Not specified in the collected record. | غير محدد في السجل المتاح.
+
+## Important Information | معلومات مهمة
+Not specified in the collected record. | غير محدد في السجل المتاح.
+
+## Keywords | الكلمات المفتاحية
+الاستعلام عن وثيقة حصر الورثة، Heirs Inventory Document Inquiry
+
+## Official Sources | المصادر الرسمية
+Source:
+بوابة ناجز - وزارة العدل، وفق النص المقدم.
+
+Source URL:
+لم يتم توفير رابط صفحة وصف الخدمة بشكل مستقل.
+
+Last Updated:
+Not provided.
+
+Collection Date:
+01/12/2026
+
+## Data Quality Notes | ملاحظات جودة البيانات
+Data Quality Note:
+This service concerns inquiry and verification of existing heirs inventory deeds. It is not the initial heirs documentation service. The prerequisite is applying for deed digitization, as stated in the supplied requirements. Fees, duration, and the separate required-documents tab were not supplied.

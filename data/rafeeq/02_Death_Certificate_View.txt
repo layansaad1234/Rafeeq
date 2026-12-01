@@ -1,0 +1,94 @@
+# View Death Certificate | عرض شهادة الوفاة
+
+## Service Information | بيانات الخدمة
+Service ID: 02
+Life event: وفاة أحد أفراد الأسرة | Death of a family member
+Knowledge base: Rafeeq
+
+Category | الفئة الرئيسية:
+Death of a family member | وفاة أحد أفراد الأسرة
+
+Subcategory | الفئة الفرعية:
+Death registration and documentation | تسجيل الوفاة وتوثيقها
+
+Life Event | الحدث:
+Death of a family member | وفاة أحد أفراد الأسرة
+
+Government Agency | الجهة الحكومية:
+Ministry of Interior – Civil Affairs | وزارة الداخلية – الأحوال المدنية
+
+Eligibility | الفئة المستهدفة:
+المواطن والمقيم المسجل والمفعل بمنصة أبشر.
+Citizens and residents with registered and activated Absher accounts.
+
+Service Channels | قنوات تقديم الخدمة:
+منصة وتطبيق أبشر. Absher website and application.
+
+Languages | لغة الخدمة:
+عربي وإنجليزي. Arabic and English.
+
+## Description | وصف الخدمة
+Service Description | وصف الخدمة:
+خدمة تمكن المواطنين والمقيمين من عرض شهادة الوفاة رقمياً مع إتاحة طباعتها وذلك لأحد الأقارب من الدرجة الأولى أو العاملين أو المحضونين.
+
+The service enables citizens and residents to digitally view and print death certificates for first-degree relatives, workers or persons under custody.
+
+## Requirements | شروط الخدمة
+Prerequisites | المتطلبات المسبقة:
+An issued death certificate must be available to view (inferred from the published application steps).
+وجود شهادة وفاة صادرة مسبقاً لعرضها (مستنتج من خطوات الخدمة).
+
+Terms of Use | شروط الاستخدام:
+لا يوجد. No additional terms listed.
+
+## Required Documents | المستندات المطلوبة
+Required Documents | المستندات المطلوبة:
+لا يوجد. No documents listed as required.
+
+## Application Steps | خطوات الخدمة
+Application Steps | الخطوات:
+1. تسجيل الدخول إلى موقع منصة أبشر.
+2. الدخول إلى "خدماتي" ثم "الأحوال المدنية" ثم "خدمات شهادة الوفاة".
+3. اختيار "عرض شهادات الوفاة".
+4. عرض شهادات الوفاة الصادرة للأقارب من الدرجة الأولى، أو للعاملين سابقاً، أو للمحضونين.
+5. اختيار إحدى الشهادات واختيار "عرض الشهادة".
+6. عرض الشهادة إلكترونياً.
+
+Application Steps in English:
+1. Log in to the Absher website.
+2. Navigate to My Services, Civil Affairs, then Death Certificate Services.
+3. Select View Death Certificates.
+4. View issued death certificates for first-degree relatives, former workers or persons under custody.
+5. Select a certificate and choose View Certificate.
+6. View the certificate electronically. Printing is also available according to the service description.
+
+## Fees and Duration | الرسوم والمدة
+Service Availability | مدة تنفيذ الخدمة:
+24/7. This does not establish a guaranteed processing time.
+
+Fees | رسوم الخدمة:
+غير متوفر. Fee information is not provided; this does not establish that the service is free.
+
+Deadlines | المواعيد النهائية:
+Not specified in the supplied source. غير مذكورة في المصدر المتاح.
+
+## Service Outcome | مخرجات الخدمة
+Not specified in the collected record. | غير محدد في السجل المتاح.
+
+## Related Services and Dependencies | الخدمات المرتبطة
+Not specified in the collected record. | غير محدد في السجل المتاح.
+
+## Important Information | معلومات مهمة
+Not specified in the collected record. | غير محدد في السجل المتاح.
+
+## Keywords | الكلمات المفتاحية
+View Death Certificate، عرض شهادة الوفاة
+
+## Official Sources | المصادر الرسمية
+Source Metadata | بيانات المصدر:
+Service launch date | تاريخ إطلاق الخدمة: 01/01/2023
+Last modified | تاريخ آخر تعديل: 02/11/2026 - 05:02 AM (Saudi Arabia time, UTC+3; DD/MM/YYYY)
+Date accessed | تاريخ الاطلاع: 01/12/2026
+Official source | المصدر الرسمي:
+https://moi.gov.sa/Pages/ElectronicServicesDetails/death-certificate-view?page=3&flag=National+ID&sortDirection=asc
+Service platform: https://www.absher.sa

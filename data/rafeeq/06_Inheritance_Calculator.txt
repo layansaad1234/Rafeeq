@@ -1,0 +1,104 @@
+# حساب المواريث | Inheritance Calculator
+
+## Service Information | بيانات الخدمة
+Service ID: 06
+Life event: وفاة أحد أفراد الأسرة | Death of a family member
+Knowledge base: Rafeeq
+
+Category:
+Death of a family member
+
+Subcategory:
+Inheritance and estate management
+
+Government Agency:
+مركز الإسناد والتصفية (إنفاذ)
+
+Platform:
+بوابة مركز الإسناد والتصفية (إنفاذ)
+
+Target Audience:
+غير محدد في المعلومات المتاحة.
+
+Service Channels:
+بوابة إلكترونية - مركز الإسناد والتصفية (إنفاذ).
+
+Service Language:
+غير محدد في المعلومات المتاحة.
+
+Service Platform URL:
+Not provided.
+
+## Description | وصف الخدمة
+Description:
+خدمة إلكترونية توفر برنامجاً إلكترونياً لحساب الميراث الشرعي لكل وارث ونسبته ومقدار حصته، مع توضيح موجز لحالة كل وارث ونصيبه الشرعي، كما تبين الخدمة المحجوبين من الورثة.
+
+English translation:
+Calculate Islamic inheritance shares, amounts, proportions and excluded heirs.
+
+## Requirements | شروط الخدمة
+Requirements:
+لا يوجد شروط.
+
+Prerequisites:
+لا توجد شروط مذكورة في صفحة الخدمة. تتطلب خطوات الحساب تحديد جنس المتوفى ومبلغ التركة والإجابة على الأسئلة.
+
+English translation:
+- No conditions listed. Calculation requires the inputs described in the steps.
+
+## Required Documents | المستندات المطلوبة
+Required Documents:
+لا يوجد مستندات مطلوبة.
+
+## Application Steps | خطوات الخدمة
+Service Steps:
+1. ادخل على بوابة مركز الإسناد والتصفية (إنفاذ).
+2. اختر المواريث ومن ثم حاسبة المواريث.
+3. حدد جنس المتوفى، ومبلغ التركة، وأجب على الأسئلة.
+4. يظهر الميراث الشرعي لكل وارث ونسبته وحصته، مع توضيح موجز لحالة كل وارث.
+
+English translation:
+1. Open Infath portal
+2. choose inheritance then calculator
+3. specify deceased sex and estate amount and answer questions
+4. view each heir’s share and status.
+
+## Fees and Duration | الرسوم والمدة
+Service Duration:
+غير محدد في المعلومات المتاحة.
+
+Service Fees:
+غير مذكور في المعلومات المتاحة.
+
+Deadline:
+غير مذكور في المعلومات المتاحة.
+
+## Service Outcome | مخرجات الخدمة
+Service Outcome:
+حساب الميراث الشرعي لكل وارث ونسبته ومقدار حصته، وتوضيح حالة كل وارث والمحجوبين من الورثة.
+
+## Related Services and Dependencies | الخدمات المرتبطة
+Not specified in the collected record. | غير محدد في السجل المتاح.
+
+## Important Information | معلومات مهمة
+Not specified in the collected record. | غير محدد في السجل المتاح.
+
+## Keywords | الكلمات المفتاحية
+حساب المواريث، Inheritance Calculator
+
+## Official Sources | المصادر الرسمية
+Source:
+المنصة الوطنية الموحدة GOV.SA - معلومات الخدمة المقدمة من المستخدم.
+
+Source URL:
+https://my.gov.sa/ Exact service URL: Not provided.
+
+Last Updated:
+Not provided.
+
+Collection Date:
+01/12/2026
+
+## Data Quality Notes | ملاحظات جودة البيانات
+Data Quality Note:
+This service calculates inheritance shares. The supplied description does not establish that the calculation constitutes a legally binding inheritance deed or completes estate distribution. No mandatory dependency on another service is stated in the supplied information.
